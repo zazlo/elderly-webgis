@@ -1,0 +1,71 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo
+
+.eslintcache
+
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Vitest
+__screenshots__/
+
+# Vite
+*.timestamp-*-*.mjs
+
+test-results/
+playwright-report/
+
+# ============================================================
+# 大数据文件 — 不上传 git，仅本地或 CDN 使用
+# ============================================================
+
+# 栅格 / 卫星影像 (UGS-1m 城市绿地栅格数据)
+public/data/UGS-1m/
+
+# 中国城市医疗资源空间分布数据集
+public/data/中国城市医疗资源空间分布数据集（2020年）/
+
+# 旧版 release JSON（已被 V2 替代）
+public/data/json-release/
+
+# 所有 GeoTIFF / 大栅格文件兜底规则
+*.tif
+*.tif.ovr
+*.geotiff
+*.tiff
+
+# 原始 Excel（已构建为 JSON，无需上传）
+public/data/*.xlsx
+public/data/*.xls
+
+# Excel 锁临时文件
+~$*
+
+# 临时草稿文件
+新建 文本文档.txt
