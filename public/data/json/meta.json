@@ -1,0 +1,345 @@
+{
+  "version": "1.0.0",
+  "buildTime": "2026-05-14T08:14:58.418Z",
+  "instTotal": 39039,
+  "commTotal": 197503,
+  "provinces": [
+    "安徽省",
+    "北京市",
+    "重庆市",
+    "福建省",
+    "甘肃省",
+    "广东省",
+    "广西壮族自治区",
+    "贵州省",
+    "海南省",
+    "河北省",
+    "河南省",
+    "黑龙江省",
+    "湖北省",
+    "湖南省",
+    "吉林省",
+    "江苏省",
+    "江西省",
+    "辽宁省",
+    "内蒙古自治区",
+    "宁夏回族自治区",
+    "青海省",
+    "山东省",
+    "山西省",
+    "陕西省",
+    "上海市",
+    "四川省",
+    "天津市",
+    "西藏自治区",
+    "新疆生产建设兵团",
+    "新疆维吾尔自治区",
+    "云南省",
+    "浙江省"
+  ],
+  "instFiles": {
+    "北京市": {
+      "file": "inst_北京市.json",
+      "count": 615,
+      "size": 892688
+    },
+    "天津市": {
+      "file": "inst_天津市.json",
+      "count": 420,
+      "size": 748502
+    },
+    "河北省": {
+      "file": "inst_河北省.json",
+      "count": 2094,
+      "size": 3588888
+    },
+    "山西省": {
+      "file": "inst_山西省.json",
+      "count": 778,
+      "size": 1098068
+    },
+    "内蒙古自治区": {
+      "file": "inst_内蒙古自治区.json",
+      "count": 557,
+      "size": 888523
+    },
+    "辽宁省": {
+      "file": "inst_辽宁省.json",
+      "count": 2175,
+      "size": 1091009
+    },
+    "吉林省": {
+      "file": "inst_吉林省.json",
+      "count": 1489,
+      "size": 1706044
+    },
+    "黑龙江省": {
+      "file": "inst_黑龙江省.json",
+      "count": 1704,
+      "size": 2664902
+    },
+    "上海市": {
+      "file": "inst_上海市.json",
+      "count": 686,
+      "size": 1167388
+    },
+    "江苏省": {
+      "file": "inst_江苏省.json",
+      "count": 2246,
+      "size": 2416804
+    },
+    "浙江省": {
+      "file": "inst_浙江省.json",
+      "count": 1539,
+      "size": 1873240
+    },
+    "安徽省": {
+      "file": "inst_安徽省.json",
+      "count": 2390,
+      "size": 3884764
+    },
+    "福建省": {
+      "file": "inst_福建省.json",
+      "count": 845,
+      "size": 456199
+    },
+    "江西省": {
+      "file": "inst_江西省.json",
+      "count": 1487,
+      "size": 2566301
+    },
+    "山东省": {
+      "file": "inst_山东省.json",
+      "count": 2466,
+      "size": 3946990
+    },
+    "河南省": {
+      "file": "inst_河南省.json",
+      "count": 3434,
+      "size": 4620110
+    },
+    "湖北省": {
+      "file": "inst_湖北省.json",
+      "count": 1876,
+      "size": 1031997
+    },
+    "湖南省": {
+      "file": "inst_湖南省.json",
+      "count": 1713,
+      "size": 2753393
+    },
+    "广东省": {
+      "file": "inst_广东省.json",
+      "count": 1708,
+      "size": 1957276
+    },
+    "广西壮族自治区": {
+      "file": "inst_广西壮族自治区.json",
+      "count": 835,
+      "size": 475478
+    },
+    "海南省": {
+      "file": "inst_海南省.json",
+      "count": 133,
+      "size": 231345
+    },
+    "重庆市": {
+      "file": "inst_重庆市.json",
+      "count": 1569,
+      "size": 2365040
+    },
+    "四川省": {
+      "file": "inst_四川省.json",
+      "count": 2595,
+      "size": 4525298
+    },
+    "贵州省": {
+      "file": "inst_贵州省.json",
+      "count": 760,
+      "size": 1046428
+    },
+    "云南省": {
+      "file": "inst_云南省.json",
+      "count": 740,
+      "size": 902277
+    },
+    "西藏自治区": {
+      "file": "inst_西藏自治区.json",
+      "count": 47,
+      "size": 100350
+    },
+    "陕西省": {
+      "file": "inst_陕西省.json",
+      "count": 902,
+      "size": 1319308
+    },
+    "甘肃省": {
+      "file": "inst_甘肃省.json",
+      "count": 337,
+      "size": 673862
+    },
+    "青海省": {
+      "file": "inst_青海省.json",
+      "count": 94,
+      "size": 197145
+    },
+    "宁夏回族自治区": {
+      "file": "inst_宁夏回族自治区.json",
+      "count": 90,
+      "size": 196709
+    },
+    "新疆维吾尔自治区": {
+      "file": "inst_新疆维吾尔自治区.json",
+      "count": 601,
+      "size": 1182649
+    },
+    "新疆生产建设兵团": {
+      "file": "inst_新疆生产建设兵团.json",
+      "count": 114,
+      "size": 241970
+    }
+  },
+  "commFiles": {
+    "北京市": {
+      "file": "comm_北京市.json",
+      "count": 1530,
+      "size": 643246
+    },
+    "天津市": {
+      "file": "comm_天津市.json",
+      "count": 1339,
+      "size": 550001
+    },
+    "河北省": {
+      "file": "comm_河北省.json",
+      "count": 3301,
+      "size": 1302306
+    },
+    "江苏省": {
+      "file": "comm_江苏省.json",
+      "count": 63,
+      "size": 27899
+    },
+    "福建省": {
+      "file": "comm_福建省.json",
+      "count": 6913,
+      "size": 2718227
+    },
+    "江西省": {
+      "file": "comm_江西省.json",
+      "count": 24372,
+      "size": 9774297
+    },
+    "山东省": {
+      "file": "comm_山东省.json",
+      "count": 23737,
+      "size": 9712018
+    },
+    "河南省": {
+      "file": "comm_河南省.json",
+      "count": 9376,
+      "size": 3668810
+    },
+    "湖北省": {
+      "file": "comm_湖北省.json",
+      "count": 22402,
+      "size": 9143884
+    },
+    "湖南省": {
+      "file": "comm_湖南省.json",
+      "count": 25602,
+      "size": 10449024
+    },
+    "广东省": {
+      "file": "comm_广东省.json",
+      "count": 20134,
+      "size": 8470507
+    },
+    "广西壮族自治区": {
+      "file": "comm_广西壮族自治区.json",
+      "count": 8786,
+      "size": 3914256
+    },
+    "海南省": {
+      "file": "comm_海南省.json",
+      "count": 320,
+      "size": 128555
+    },
+    "重庆市": {
+      "file": "comm_重庆市.json",
+      "count": 4395,
+      "size": 1947538
+    },
+    "四川省": {
+      "file": "comm_四川省.json",
+      "count": 9070,
+      "size": 3681659
+    },
+    "贵州省": {
+      "file": "comm_贵州省.json",
+      "count": 1378,
+      "size": 570405
+    },
+    "云南省": {
+      "file": "comm_云南省.json",
+      "count": 8563,
+      "size": 3870980
+    },
+    "西藏自治区": {
+      "file": "comm_西藏自治区.json",
+      "count": 25,
+      "size": 9295
+    },
+    "陕西省": {
+      "file": "comm_陕西省.json",
+      "count": 15506,
+      "size": 6203352
+    },
+    "甘肃省": {
+      "file": "comm_甘肃省.json",
+      "count": 7568,
+      "size": 3050696
+    },
+    "青海省": {
+      "file": "comm_青海省.json",
+      "count": 628,
+      "size": 260052
+    },
+    "宁夏回族自治区": {
+      "file": "comm_宁夏回族自治区.json",
+      "count": 1481,
+      "size": 633306
+    },
+    "新疆维吾尔自治区": {
+      "file": "comm_新疆维吾尔自治区.json",
+      "count": 976,
+      "size": 429632
+    },
+    "新疆生产建设兵团": {
+      "file": "comm_新疆生产建设兵团.json",
+      "count": 38,
+      "size": 16516
+    }
+  },
+  "fieldMap": {
+    "i": "index",
+    "ds": "dataSource(I=机构/C=社区)",
+    "p": "province",
+    "c": "city",
+    "d": "adminDistrict",
+    "n": "name",
+    "a": "address",
+    "da": "detailAddress",
+    "desc": "description",
+    "bi": "bedsInfo",
+    "bc": "bedsCount",
+    "t": "tags",
+    "tl": "tagList",
+    "sh": "serviceHours",
+    "ss": "serviceScope",
+    "sv": "services",
+    "ac": "adminCode",
+    "lat": "lat",
+    "lng": "lng"
+  }
+}

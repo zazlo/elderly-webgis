@@ -1,0 +1,50 @@
+/* ============================================================
+   全局基础重置 — 智慧养老资源空间评估系统
+   原则：只重置骨架层，不干涉任何业务组件内部样式
+   ============================================================ */
+
+@import './base.css';
+
+/* ── 1. 彻底清除 Vite 默认模板的干预 ── */
+/* 原 main.css 中的 max-width / margin / padding / grid 全部移除 */
+
+/* ── 2. 全屏流体骨架 ── */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* 防止根层出现滚动条，由各页面自行管理 */
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  /* 取消 Vite 默认的 max-width 限制和居中干预 */
+  max-width: none;
+  display: block;
+}
+
+/* ── 3. 通用 box-sizing（base.css 已设置，此处加固） ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ── 4. 链接样式（保留原有，但不影响布局） ── */
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: color 0.3s;
+}
+
+@media (hover: hover) {
+  a:hover {
+    color: hsla(160, 100%, 37%, 0.8);
+  }
+}

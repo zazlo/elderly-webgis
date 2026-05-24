@@ -1,0 +1,40 @@
+你现在卡在这个界面的原因在于：这是一个完全空的新仓库，没有任何代码提交（Commit），因此右侧不会显示“Releases”入口。 GitHub 不允许在连基础分支都没有的空仓库里创建 Release。
+
+你需要先“破冰”，随便提交一个文件让仓库初始化，然后再执行你的那套 Release 步骤。以下是接下来的具体操作指南：
+
+第一步：初始化仓库（打破空状态）
+在你当前截图的这个页面，找到中间偏上的那行小字：Get started by creating a new file or uploading an existing file.
+
+点击蓝色的 creating a new file 链接。
+
+在上方 Name your file... 的框里填入：README.md（随便写点什么，比如写个 # 养老数据 在正文框里）。
+
+直接拉到页面最底部，点击绿色的 Commit changes... 按钮，再点一次弹窗里的 Commit changes。
+
+完成这一步后，你的仓库就有了第一个文件和 main 分支，页面布局也会变成正常的代码仓库页面。
+
+第二步：创建 Release 并上传 56 个文件
+在正常的仓库页面中，看向页面的最右侧边栏 (About 下方)，你会看到 Releases 选项。点击它（或者点击 Create a new release）。
+
+Choose a tag： 点击按钮，输入 v1.0.0，然后选择 + Create new tag: v1.0.0 on publish。
+
+Release title： 随便起个名字，比如 v1.0.0 Data Release。
+
+Attach binaries by dropping them here...： 找到页面下方虚线框的区域。打开你电脑的文件夹，选中 public/data/json-release/ 下的那 56 个文件，直接拖拽到这个虚线框里等待上传完成。
+
+点击最下方的绿色按钮 Publish release。
+
+第三步：修改前端配置并重新部署
+你的仓库主页显示你的用户名是 zazlo，所以你需要将之前的占位符替换成真实的路径。
+
+回到你的 Vue 项目代码，打开 .env.production 文件。
+
+将变量修改为（注意我已经帮你把用户名替换为了 zazlo，并且去掉了末尾可能导致拼接错误的斜杠，建议检查你代码里后续拼接时有没有加斜杠）：
+
+Plaintext
+VITE_DATA_CDN_URL=https://cdn.jsdelivr.net/gh/zazlo/elderly-data@v1.0.0
+在终端重新运行打包命令：
+
+Bash
+npm run build
+将打包出来的 dist 目录重新部署到你的服务器即可。这样你的项目就会直接通过 jsDelivr 的全球节点去拉取 GitHub 上的那 56 个数据文件了，加载速度会大幅提升。
